@@ -1,0 +1,10 @@
+How many Type  of Function ?
+There are 2 Function
+1.build in Function : >>>
+2.user define funtion : ....
+    _Return Function : .....
+       +No Parameter 
+       +With Parameter
+    _No Return Function : ....
+       +No Parameter
+       +With Parameter

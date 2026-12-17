@@ -1,0 +1,4 @@
+condition statement
+1. if_statement :____-
+2. if else_statement: 
+3. if elif else statement
