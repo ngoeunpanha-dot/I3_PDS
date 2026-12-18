@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        <input type="text" placeholder="Enter Username" readonly><br><br>
+        <label for="">Phone</label><br>
+        <input type="number"><br><br>
+
+        <label for="">Password</label><br>
+        <input type="password"><br><br>
+
+        <label for="">Email</label><br>
+        <input type="email"><br><br>
+
+        <label for="website">Website / Portfolio</label><br>
+        <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+
+        <label for="">Upload File</label><br>
+        <input type="file"><br><br>
+
+        <label for="">Date</label><br>
+        <input type="date"><br><br>
+
+        <label for="">Color</label><br>
+        <input type="color"><br><br>
+
+        <label for="">Range</label><br>
+        <input type="range"><br><br>
+
+        <label for="">Search</label><br>
+        <input type="search"><br><br>
+
+        <label for="">Gender</label><br>
+        Male:</Main>ale:<input type="radio" name="Gender" id=""><br>
+        Female:<input type="radio" name="Gender"><br><br>
+
+        <label for="">1.What fruit do you like?</label><br>
+        Apple<input type="checkbox"><br>
+        Banana<input type="checkbox"><br>
+        Coconut<input type="checkbox"><br>
+        Dragon Fruit<input type="checkbox"><br>
+        Eggfruit<input type="checkbox"><br>
+        Fig<input type="checkbox"><br>
+        Grape<input type="checkbox"><br>
+        Mango<input type="checkbox"><br>
+        Orange<input type="checkbox"><br>
+        Longan<input type="checkbox"><br>
+
+        <button type="Save">Save</button>
+        <button type="Submit">Submit</button>
+        <button type="Reset">Reset</button><br><br>
+
+
+    <fieldset>
+        <legend>Account Information</legend>
+
+        <label for="username">Username *</label><br>
+        <input type="text" id="username" name="username" placeholder="Enter Username" minlength="3" maxlength="20" required><br><br>
+
+        <label for="phone">Phone</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="e.g. 012-345-678"><br><br>
+
+        <label for="password">Password *</label><br>
+        <input type="password" id="password" name="password" minlength="6" required><br><br>
+
+        <label for="email">Email *</label><br>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+        <!-- Added: Website URL input -->
+        <label for="website">Website / Portfolio</label><br>
+        <input type="url" id="website" name="website" placeholder="https://example.com"><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="file">Upload File</label><br>
+        <input type="file" id="file" name="file" accept=".jpg,.png,.pdf"><br><br>
+
+        <label for="date">Date</label><br>
+        <input type="date" id="date" name="date"><br><br>
+
+        <!-- Added: Time and Month inputs -->
+        <label for="time">Preferred Time</label><br>
+        <input type="time" id="time" name="time"><br><br>
+
+        <label for="month">Birth Month</label><br>
+        <input type="month" id="month" name="month"><br><br>
+
+        <label for="color">Favorite Color</label><br>
+        <input type="color" id="color" name="color" value="#007bff"><br><br>
+
+        <label for="range">Experience Level (1–10)</label><br>
+        <input type="range" id="range" name="range" min="1" max="10" value="5"><br><br>
+
+        <label for="search">Search</label><br>
+        <input type="search" id="search" name="search" placeholder="Search..."><br><br>
+
+        <!-- Added: Dropdown select menu -->
+        <label for="country">Country</label><br>
+        <select id="country" name="country">
+            <option value="">-- Select a country --</option>
+            <option value="kh">Cambodia</option>
+            <option value="th">Thailand</option>
+            <option value="vn">Vietnam</option>
+            <option value="us">United States</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <!-- Added: Input with autocomplete suggestions (datalist) -->
+        <label for="browser">Preferred Browser</label><br>
+        <input list="browsers" id="browser" name="browser" placeholder="Type or select...">
+        <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Safari">
+            <option value="Edge">
+        </datalist><br><br>
+
+        <label>Gender</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Preferences & Feedback</legend>
+
+        <label>1. What fruit do you like?</label><br>
+        <input type="checkbox" id="apple" name="fruit" value="apple">
+        <label for="apple">Apple</label><br>
+        <input type="checkbox" id="banana" name="fruit" value="banana">
+        <label for="banana">Banana</label><br>
+        <input type="checkbox" id="coconut" name="fruit" value="coconut">
+        <label for="coconut">Coconut</label><br>
+        <input type="checkbox" id="dragon-fruit" name="fruit" value="dragon-fruit">
+        <label for="dragon-fruit">Dragon Fruit</label><br>
+        <input type="checkbox" id="eggfruit" name="fruit" value="eggfruit">
+        <label for="eggfruit">Eggfruit</label><br>
+        <input type="checkbox" id="fig" name="fruit" value="fig">
+        <label for="fig">Fig</label><br>
+        <input type="checkbox" id="grape" name="fruit" value="grape">
+        <label for="grape">Grape</label><br>
+        <input type="checkbox" id="mango" name="fruit" value="mango">
+        <label for="mango">Mango</label><br>
+        <input type="checkbox" id="orange" name="fruit" value="orange">
+        <label for="orange">Orange</label><br>
+        <input type="checkbox" id="longan" name="fruit" value="longan">
+        <label for="longan">Longan</label><br><br>
+
+    
+        <label for="comments">Additional Comments</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write your message here..."></textarea><br><br>
+
+        <label for="form-progress">Form Completion:</label><br>
+        <progress id="form-progress" value="0" max="100"></progress><br><br>
+        <input type="hidden" name="form_id" value="user-registration-01">
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the Terms and Conditions *</label><br><br>
+    </fieldset>
+
+    <br>
+
+    <button type="button">Save</button>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
